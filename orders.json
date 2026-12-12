@@ -34,427 +34,569 @@
    "cake": "pineapple",
    "no": 1,
    "name": "K.V. Paulose (Kaikaran)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 2,
    "name": "K.V. Kuriakose (Pathru)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 3,
    "name": "Mini Shibu",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 4,
    "name": "Elias (Pipe)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 5,
    "name": "Moly (Alex Kuriakose)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 6,
    "name": "Eldho (KK) [Bijitt Bro]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 7,
    "name": "Jacob Kooran (Lalu Jacob)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 8,
    "name": "Johan John",
-   "qty": 2
+   "qty": 2,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 9,
    "name": "Vijo Olappura (Cyril Chachan)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 10,
    "name": "Linet Leevan [Lisona]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 11,
    "name": "Albin [Ginesh]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 12,
    "name": "PK Scaria (Sandra Scaria)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 13,
    "name": "Abel Shibu",
-   "qty": 2
+   "qty": 2,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 14,
    "name": "K.V. Eldho [Edwin Eldho]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 15,
    "name": "Arun Chettan",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 16,
    "name": "Aneesha Daniel",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 17,
    "name": "Biji Thulapilly",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 18,
    "name": "Cyril",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 19,
    "name": "Biju George",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 20,
    "name": "Suni Varghese",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 21,
    "name": "Basil Shaji",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 22,
    "name": "Ebitta Wilson",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 23,
    "name": "Emmanuel Elias",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 24,
    "name": "Mercy Philip",
-   "qty": 1
+   "qty": 1,
+   "paid": true,
+   "given": false
   },
   {
    "cake": "pineapple",
    "no": 25,
    "name": "Albin Girosh",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 1,
    "name": "Susan Alias (Panthaplakkal)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 2,
    "name": "Moly (Basil Varghese)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 3,
    "name": "Elias Kooran (Ebin Elias)",
-   "qty": 2
+   "qty": 2,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 4,
    "name": "Varghese Kuriakose (Passport)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 5,
    "name": "Watch Paulose",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 6,
    "name": "Shaji Kooran (Aabel)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 7,
    "name": "P.V. Varghese [Kuri]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 8,
    "name": "Abhison (Susi Samajam) Chirangara",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 9,
    "name": "Abhigail",
-   "qty": 1
+   "qty": 1,
+   "paid": true,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 10,
    "name": "Joy (Shesin) Chirangara",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 11,
    "name": "P.K. Tomy (Tisnu)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 12,
    "name": "Asha Gineev",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 13,
    "name": "Alias K.M. (Greenas Alias)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "plum",
    "no": 14,
    "name": "Alias Paul P Sanil",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 1,
    "name": "Korath P.K.",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 2,
    "name": "Abraham (ex-Kaikaran)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 3,
    "name": "KSEB Eldho",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 4,
    "name": "Lijo (Car)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 5,
    "name": "Fr. Jacob",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 6,
    "name": "Dr. Grace Rachel",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 7,
    "name": "Iris Jis",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 8,
    "name": "Varghese Elby",
-   "qty": 5
+   "qty": 5,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 9,
    "name": "Eldho Electrician",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 10,
    "name": "Varghese Kuriakose (Passport)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 11,
    "name": "Suja Kuriakose (Jeep Kuriakose)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 12,
    "name": "Sanitha [Basil Shibu]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 13,
    "name": "Binto P. George (Chirangara)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 14,
    "name": "Meera Varghese",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 15,
    "name": "Anna Mathew",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 16,
    "name": "Glory Elias",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 17,
    "name": "George Kattuchira",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 18,
    "name": "Reji Mash",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 19,
    "name": "Nelson",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 20,
    "name": "Dixon",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 21,
    "name": "Sonia Leevan (Linet)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 22,
    "name": "Biji Thulapilly",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 23,
    "name": "Hega Saji",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 24,
    "name": "Jeena Basil [Julie]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 25,
    "name": "Eldho Saji",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 26,
    "name": "Alson [Ebitta]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 27,
    "name": "Tony [Canal]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 28,
    "name": "Nissy [Nishan]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 29,
    "name": "P.K. Tomy [Tisnu]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 30,
    "name": "Mary Jose Kanneth Mambra",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 31,
    "name": "Chinnamma Varghese Kanneth [Eldho Varghese]",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   },
   {
    "cake": "dates",
    "no": 32,
    "name": "Mathew ippe (raji mash)",
-   "qty": 1
+   "qty": 1,
+   "paid": false,
+   "given": false
   }
  ]
 }
