@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T10:51:37.074Z",
+ "updatedAt": "2026-12-13T11:18:31.081Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -243,6 +243,14 @@
    "no": 27,
    "name": "St kurikose church",
    "qty": 3,
+   "paid": false,
+   "given": false
+  },
+  {
+   "cake": "pineapple",
+   "no": 28,
+   "name": "Akhil babu",
+   "qty": 1,
    "paid": false,
    "given": false
   },
