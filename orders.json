@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T05:24:55.775Z",
+ "updatedAt": "2026-12-13T05:26:03.259Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -241,7 +241,7 @@
   {
    "cake": "plum",
    "no": 1,
-   "name": "Susan Alias (Panthaplakkal)",
+   "name": "Susan Alias (Panthaplakka)",
    "qty": 1,
    "paid": false,
    "given": false
