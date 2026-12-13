@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T05:21:36.556Z",
+ "updatedAt": "2026-12-13T05:22:57.333Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -226,6 +226,14 @@
    "cake": "pineapple",
    "no": 25,
    "name": "Albin Girosh",
+   "qty": 1,
+   "paid": false,
+   "given": false
+  },
+  {
+   "cake": "pineapple",
+   "no": 26,
+   "name": "Beena skaria (arun)",
    "qty": 1,
    "paid": false,
    "given": false
