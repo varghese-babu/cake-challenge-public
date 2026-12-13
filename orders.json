@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T05:02:11.192Z",
+ "updatedAt": "2026-12-13T05:07:56.414Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -387,7 +387,7 @@
    "no": 6,
    "name": "Dr. Grace Rachel",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": false
   },
   {
