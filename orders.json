@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T05:00:50.012Z",
+ "updatedAt": "2026-12-13T05:02:11.192Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -355,7 +355,7 @@
    "no": 2,
    "name": "Abraham (ex-Kaikaran)",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": false
   },
   {
