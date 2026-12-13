@@ -7,8 +7,7 @@
    "emoji": "🍍",
    "weight": "700 g",
    "color": "#e0a100",
-   "price": 390,
-   "profit": 60
+   "price": 390
   },
   {
    "id": "plum",
@@ -16,8 +15,7 @@
    "emoji": "🎄",
    "weight": "700 g",
    "color": "#7b2d5b",
-   "price": 340,
-   "profit": 80
+   "price": 340
   },
   {
    "id": "dates",
@@ -25,8 +23,7 @@
    "emoji": "🥕",
    "weight": "700 g",
    "color": "#d0641c",
-   "price": 350,
-   "profit": 70
+   "price": 350
   }
  ],
  "orders": [
