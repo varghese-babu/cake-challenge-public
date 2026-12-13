@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T05:12:45.491Z",
+ "updatedAt": "2026-12-13T05:13:25.819Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -587,7 +587,7 @@
    "no": 31,
    "name": "Chinnamma Varghese Kanneth [Eldho Varghese]",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": false
   },
   {
