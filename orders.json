@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T16:42:01.214Z",
+ "updatedAt": "2026-12-19T16:44:08.651Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -415,6 +415,14 @@
    "cake": "plum",
    "no": 14,
    "name": "Alias Paul P Sanil",
+   "qty": 1,
+   "paid": false,
+   "given": false
+  },
+  {
+   "cake": "plum",
+   "no": 15,
+   "name": "Extra plumm 1",
    "qty": 1,
    "paid": false,
    "given": false
