@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:02:14.292Z",
+ "updatedAt": "2026-12-20T05:03:05.410Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -81,7 +81,7 @@
    "name": "Jacob Kooran (Lalu Jacob)",
    "qty": 1,
    "paid": true,
-   "given": false
+   "given": true
   },
   {
    "cake": "pineapple",
@@ -696,7 +696,7 @@
    "no": 34,
    "name": "Lisy baby(poovanthara)",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": false
   },
   {
