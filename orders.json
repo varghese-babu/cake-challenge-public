@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T06:14:10.075Z",
+ "updatedAt": "2026-12-20T06:19:35.677Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -73,7 +73,7 @@
    "name": "Eldho (KK) [Bijitt Bro]",
    "qty": 1,
    "paid": false,
-   "given": false
+   "given": true
   },
   {
    "cake": "pineapple",
@@ -297,7 +297,7 @@
    "name": "Dn Tony joy",
    "qty": 1,
    "paid": false,
-   "given": false
+   "given": true
   },
   {
    "cake": "pineapple",
