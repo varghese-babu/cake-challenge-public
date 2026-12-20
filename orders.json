@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:24:30.371Z",
+ "updatedAt": "2026-12-20T05:27:49.763Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -593,7 +593,7 @@
    "name": "Sonia Leevan (Linet)",
    "qty": 1,
    "paid": false,
-   "given": false
+   "given": true
   },
   {
    "cake": "dates",
