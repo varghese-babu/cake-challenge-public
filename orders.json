@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:13:10.490Z",
+ "updatedAt": "2026-12-20T05:14:16.677Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -32,8 +32,8 @@
    "no": 1,
    "name": "K.V. Paulose (Kaikaran)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "pineapple",
@@ -200,7 +200,7 @@
    "no": 22,
    "name": "Ebitta Wilson",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": true
   },
   {
@@ -432,7 +432,7 @@
    "no": 1,
    "name": "Korath P.K.",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": true
   },
   {
@@ -568,8 +568,8 @@
    "no": 18,
    "name": "Reji Mash",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
