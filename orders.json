@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:16:30.412Z",
+ "updatedAt": "2026-12-20T15:52:27.356Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -280,7 +280,7 @@
    "no": 32,
    "name": "Basil joy",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": true
   },
   {
