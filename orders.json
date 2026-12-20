@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:00:54.944Z",
+ "updatedAt": "2026-12-20T05:01:43.902Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -400,8 +400,8 @@
    "no": 12,
    "name": "Asha Gineev",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "plum",
@@ -481,7 +481,7 @@
    "name": "Iris Jis",
    "qty": 1,
    "paid": true,
-   "given": false
+   "given": true
   },
   {
    "cake": "dates",
