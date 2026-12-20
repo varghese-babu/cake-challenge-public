@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:43:56.967Z",
+ "updatedAt": "2026-12-20T05:47:53.115Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -420,14 +420,6 @@
    "given": false
   },
   {
-   "cake": "plum",
-   "no": 15,
-   "name": "Extra plumm 1",
-   "qty": 1,
-   "paid": false,
-   "given": false
-  },
-  {
    "cake": "dates",
    "no": 1,
    "name": "Korath P.K.",
@@ -730,6 +722,14 @@
    "qty": 1,
    "paid": false,
    "given": false
+  },
+  {
+   "cake": "dates",
+   "no": 39,
+   "name": "Extra dates",
+   "qty": 1,
+   "paid": true,
+   "given": true
   }
  ]
 }
