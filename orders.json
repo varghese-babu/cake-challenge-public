@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:11:07.476Z",
+ "updatedAt": "2026-12-20T05:12:08.340Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -41,7 +41,7 @@
    "name": "K.V. Kuriakose (Pathru)",
    "qty": 1,
    "paid": false,
-   "given": false
+   "given": true
   },
   {
    "cake": "pineapple",
@@ -536,8 +536,8 @@
    "no": 14,
    "name": "Meeva Varghese",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
@@ -552,8 +552,8 @@
    "no": 16,
    "name": "Glory Elias",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
