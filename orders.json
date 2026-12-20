@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:47:53.115Z",
+ "updatedAt": "2026-12-20T05:48:34.428Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -142,7 +142,7 @@
   {
    "cake": "pineapple",
    "no": 15,
-   "name": "Arun Chettan",
+   "name": "Arun Chettan (Suni given)",
    "qty": 1,
    "paid": true,
    "given": true
@@ -264,8 +264,8 @@
    "no": 30,
    "name": "Basil benny",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "pineapple",
