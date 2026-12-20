@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T06:50:06.904Z",
+ "updatedAt": "2026-12-20T07:54:21.928Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -160,8 +160,8 @@
    "no": 17,
    "name": "Biji Thelapilly(asha saji)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "pineapple",
