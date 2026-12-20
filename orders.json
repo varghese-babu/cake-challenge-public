@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:53:31.440Z",
+ "updatedAt": "2026-12-20T15:57:51.873Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -417,7 +417,7 @@
    "name": "Alias K.M. (Greenas Alias)",
    "qty": 1,
    "paid": true,
-   "given": true
+   "given": false
   },
   {
    "cake": "dates",
