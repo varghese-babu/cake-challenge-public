@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T04:50:05.849Z",
+ "updatedAt": "2026-12-20T04:51:07.877Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -633,7 +633,7 @@
    "name": "Alson [Ebitta]",
    "qty": 1,
    "paid": true,
-   "given": false
+   "given": true
   },
   {
    "cake": "dates",
