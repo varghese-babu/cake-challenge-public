@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:12:08.340Z",
+ "updatedAt": "2026-12-20T05:13:10.490Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -320,8 +320,8 @@
    "no": 2,
    "name": "Moly (Basil Varghese)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "plum",
@@ -577,7 +577,7 @@
    "name": "Nelson",
    "qty": 1,
    "paid": true,
-   "given": false
+   "given": true
   },
   {
    "cake": "dates",
