@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T06:08:16.582Z",
+ "updatedAt": "2026-12-20T06:09:45.181Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -608,8 +608,8 @@
    "no": 25,
    "name": "Eldho Saji",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
