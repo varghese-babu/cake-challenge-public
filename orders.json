@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:53:13.396Z",
+ "updatedAt": "2026-12-20T15:53:31.440Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -232,7 +232,7 @@
    "no": 26,
    "name": "Beena skaria (arun)",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": true
   },
   {
