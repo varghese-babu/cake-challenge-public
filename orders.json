@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:03:20.581Z",
+ "updatedAt": "2026-12-20T05:03:52.387Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -456,8 +456,8 @@
    "no": 4,
    "name": "Lijo (Car)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
