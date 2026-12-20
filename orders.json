@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:32:42.441Z",
+ "updatedAt": "2026-12-20T05:40:53.729Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -488,8 +488,8 @@
    "no": 8,
    "name": "Varghese Elby",
    "qty": 5,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
