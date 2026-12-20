@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T04:54:16.039Z",
+ "updatedAt": "2026-12-20T04:55:18.194Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -505,7 +505,7 @@
    "name": "Varghese Kuriakose (Passport)",
    "qty": 1,
    "paid": false,
-   "given": false
+   "given": true
   },
   {
    "cake": "dates",
