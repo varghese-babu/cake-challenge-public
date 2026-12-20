@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:14:16.677Z",
+ "updatedAt": "2026-12-20T05:15:02.594Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -185,7 +185,7 @@
    "name": "Suni Varghese",
    "qty": 1,
    "paid": true,
-   "given": false
+   "given": true
   },
   {
    "cake": "pineapple",
