@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:49:18.550Z",
+ "updatedAt": "2026-12-20T05:50:26.988Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -129,7 +129,7 @@
    "name": "Abel Shibu",
    "qty": 2,
    "paid": false,
-   "given": false
+   "given": true
   },
   {
    "cake": "pineapple",
