@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T04:53:02.940Z",
+ "updatedAt": "2026-12-20T04:53:30.522Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -305,7 +305,7 @@
    "name": "T K Johnson (kaikkaran)",
    "qty": 1,
    "paid": false,
-   "given": false
+   "given": true
   },
   {
    "cake": "plum",
@@ -344,7 +344,7 @@
    "no": 5,
    "name": "Paulose(nikhil paul)",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": false
   },
   {
