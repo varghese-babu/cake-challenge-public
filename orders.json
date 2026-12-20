@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:03:52.387Z",
+ "updatedAt": "2026-12-20T05:04:20.235Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -120,8 +120,8 @@
    "no": 12,
    "name": "PK Scaria (Sandra Scaria)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "pineapple",
