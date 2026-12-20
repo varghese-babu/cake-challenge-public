@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:04:20.235Z",
+ "updatedAt": "2026-12-20T05:09:49.727Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -64,8 +64,8 @@
    "no": 5,
    "name": "Moly (Alex Kuriakose)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "pineapple",
@@ -112,8 +112,8 @@
    "no": 11,
    "name": "Albin [Ginesh]",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "pineapple",
@@ -224,8 +224,8 @@
    "no": 25,
    "name": "Albin Girosh",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "pineapple",
@@ -312,8 +312,8 @@
    "no": 1,
    "name": "Susan Alias (Panthaplakka)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "plum",
@@ -328,8 +328,8 @@
    "no": 3,
    "name": "Elias Kooran (Ebin Elias)",
    "qty": 2,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "plum",
@@ -360,8 +360,8 @@
    "no": 7,
    "name": "P.U Varghese [Kuri]",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "plum",
@@ -384,16 +384,16 @@
    "no": 10,
    "name": "Joy (Sherin) Chirangara",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "plum",
    "no": 11,
    "name": "P.K. Tomy (Tisnu)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "plum",
@@ -408,8 +408,8 @@
    "no": 13,
    "name": "Alias K.M. (Greenas Alias)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "plum",
@@ -512,24 +512,24 @@
    "no": 11,
    "name": "Suja Kuriakose (Jeep Kuriakose)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
    "no": 12,
    "name": "Sanitha [Basil Shibu]",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
    "no": 13,
    "name": "Binto P. George (Chirangara)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
@@ -600,8 +600,8 @@
    "no": 22,
    "name": "Biji Thelapilly",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
@@ -656,8 +656,8 @@
    "no": 29,
    "name": "P.K. Tomy [Tisnu]",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
@@ -673,7 +673,7 @@
    "name": "Chinnamma Varghese Kanneth [Eldho Varghese]",
    "qty": 1,
    "paid": true,
-   "given": false
+   "given": true
   },
   {
    "cake": "dates",
@@ -688,8 +688,8 @@
    "no": 33,
    "name": "Asha saji(alex saji)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
@@ -704,8 +704,8 @@
    "no": 35,
    "name": "Febin Kuriakose",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
