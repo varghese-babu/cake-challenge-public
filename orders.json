@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T04:48:23.533Z",
+ "updatedAt": "2026-12-20T04:50:05.849Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -177,7 +177,7 @@
    "name": "Anju George",
    "qty": 1,
    "paid": true,
-   "given": false
+   "given": true
   },
   {
    "cake": "pineapple",
