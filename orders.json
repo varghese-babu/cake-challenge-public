@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:15:02.594Z",
+ "updatedAt": "2026-12-20T05:15:13.686Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -569,7 +569,7 @@
    "name": "Reji Mash",
    "qty": 1,
    "paid": true,
-   "given": true
+   "given": false
   },
   {
    "cake": "dates",
