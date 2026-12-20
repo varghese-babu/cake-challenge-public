@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:18:41.539Z",
+ "updatedAt": "2026-12-20T05:24:30.371Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -136,8 +136,8 @@
    "no": 14,
    "name": "K.V. Eldho [Edwin Eldho]",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "pineapple",
@@ -584,8 +584,8 @@
    "no": 20,
    "name": "Dixon",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
@@ -608,8 +608,8 @@
    "no": 23,
    "name": "Hega Saji",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
@@ -640,16 +640,16 @@
    "no": 27,
    "name": "Tony thomas",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
    "no": 28,
    "name": "Nissy [Nishan]",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
@@ -680,8 +680,8 @@
    "no": 32,
    "name": "Mathew ippe (raji mash)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
