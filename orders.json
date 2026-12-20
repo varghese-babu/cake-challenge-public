@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:15:13.686Z",
+ "updatedAt": "2026-12-20T05:16:54.407Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -712,8 +712,8 @@
    "no": 36,
    "name": "Basil Kuriakose(mangalassery)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
