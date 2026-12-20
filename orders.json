@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:27:49.763Z",
+ "updatedAt": "2026-12-20T05:28:51.919Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -616,8 +616,8 @@
    "no": 24,
    "name": "Jeena Basil [Julie]",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
