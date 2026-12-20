@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T16:47:52.177Z",
+ "updatedAt": "2026-12-20T04:48:23.533Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -720,8 +720,8 @@
    "no": 37,
    "name": "Johaan (Dr .Wilson)",
    "qty": 1,
-   "paid": false,
-   "given": false
+   "paid": true,
+   "given": true
   },
   {
    "cake": "dates",
