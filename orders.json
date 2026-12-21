@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T16:03:40.081Z",
+ "updatedAt": "2026-12-21T13:39:05.119Z",
  "cakes": [
   {
    "id": "pineapple",
@@ -552,7 +552,7 @@
    "no": 17,
    "name": "George Kattuchira(ajin kond poi)",
    "qty": 1,
-   "paid": false,
+   "paid": true,
    "given": true
   },
   {
